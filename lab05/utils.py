@@ -1,0 +1,8 @@
+API_KEY = 'eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJhZDVhNDU4YzljZmMxODdjZThlMDdhM2ZiYTU1MjE0YyIsInN1YiI6IjY1NzRkNzA2ZTkzZTk1MDExZDRlMmM2MiIsInNjb3BlcyI6WyJhcGlfcmVhZCJdLCJ2ZXJzaW9uIjoxfQ.MsO7CO9573rr8rTEczZJ4PW6dnVX9xuU2OUNOcaHEts'
+MOVIES_URL = 'https://api.themoviedb.org/3/trending/movie/'
+TV_URL = 'https://api.themoviedb.org/3/trending/tv/'
+
+def csv_output(data):
+    print('title,rating')
+    for entry in data:
+        print(f'{entry['title']},{entry['rating']}')
